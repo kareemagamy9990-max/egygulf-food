@@ -153,7 +153,7 @@ button{font-family:inherit; cursor:pointer;}
   border-bottom:1px solid var(--line-on-dark);
 }
 .utility-bar .container{
-  display:flex; align-items:center; justify-content:space-between;
+  display:flex; align-items:center; justify-content:flex-end;
   height:38px;
 }
 .utility-links{display:flex; gap:22px;}
