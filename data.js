@@ -111,6 +111,104 @@ const SITE_DATA = {
         "en": "Welcoming visitors and partnership requests at Food Africa"
       },
       "link": ""
+    },
+    {
+      "image": "images/events/expo-2026-booth-visitors.webp",
+      "banner": false,
+      "position": "center 40%",
+      "title": {
+        "ar": "زوار من كل الجنسيات في جناحنا",
+        "en": "Visitors from around the world at our booth"
+      },
+      "sub": {
+        "ar": "تذوّق منتجاتنا والتعرف على علاماتنا في معرض فود أفريقيا 2026",
+        "en": "Tasting our products and meeting our brands at Food Africa 2026"
+      },
+      "link": ""
+    },
+    {
+      "image": "images/events/expo-2026-gulf-meeting.webp",
+      "banner": false,
+      "position": "center 35%",
+      "title": {
+        "ar": "اجتماعات مع مستوردين من الخليج",
+        "en": "Meetings with Gulf importers"
+      },
+      "sub": {
+        "ar": "فرص تصدير جديدة لأسواق الخليج من قلب المعرض",
+        "en": "New export opportunities for Gulf markets"
+      },
+      "link": ""
+    },
+    {
+      "image": "images/events/expo-2026-partners-talk.webp",
+      "banner": false,
+      "position": "center 40%",
+      "title": {
+        "ar": "نقاشات مع شركائنا",
+        "en": "Conversations with our partners"
+      },
+      "sub": {
+        "ar": "معًا نحو التميّز",
+        "en": "Together towards excellence"
+      },
+      "link": ""
+    },
+    {
+      "image": "images/events/expo-2026-honor-bisan.webp",
+      "banner": false,
+      "position": "center 30%",
+      "title": {
+        "ar": "تكريم خاص لشركائنا",
+        "en": "Special recognition for our partners"
+      },
+      "sub": {
+        "ar": "تقديرًا لشراكة طويلة ونجاح مشترك",
+        "en": "Celebrating a long partnership and shared success"
+      },
+      "link": ""
+    },
+    {
+      "image": "images/events/expo-2026-honor-bisan-team.webp",
+      "banner": false,
+      "position": "center 35%",
+      "title": {
+        "ar": "تكريم شركة بيسان – ليبيا",
+        "en": "Honoring Bisan Co. – Libya"
+      },
+      "sub": {
+        "ar": "شريكنا في استيراد المواد الغذائية في ليبيا",
+        "en": "Our food import partner in Libya"
+      },
+      "link": ""
+    },
+    {
+      "image": "images/events/expo-2026-business-meeting.webp",
+      "banner": false,
+      "position": "center 40%",
+      "title": {
+        "ar": "جلسات عمل في جناح الشركة",
+        "en": "Business meetings at our booth"
+      },
+      "sub": {
+        "ar": "طلبات تعاون وتصدير وتصنيع خاص",
+        "en": "Partnership, export and private-label requests"
+      },
+      "link": ""
+    },
+    {
+      "image": "images/events/expo-2026-honor-es-group.webp",
+      "banner": false,
+      "position": "center 35%",
+      "title": {
+        "ar": "تكريم شركة ES Group",
+        "en": "Recognition for ES Group"
+      },
+      "sub": {
+        "ar": "تقديرًا لشراكتنا الناجحة",
+        "en": "Celebrating our successful partnership"
+      },
+      "link": ""
     }
   ],
   "brands": [
