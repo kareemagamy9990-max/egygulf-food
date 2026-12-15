@@ -45,8 +45,8 @@ const P = (...parts) => parts.join(SEP);
 /* ======================================================================
    Serialisation — the exact file format the site loads
    ====================================================================== */
-const serData = d => '// EgyGulf Foods — site content. Edited from /admin.html; you can also edit by hand.\nconst SITE_DATA = ' + JSON.stringify(d, null, 2) + ';\n';
-const serI18n = t => '// EgyGulf Foods — page texts (ar/en). Edited from /admin.html; you can also edit by hand.\nconst I18N = ' + JSON.stringify(t, null, 2) + ';\n';
+const serData = d => '// EgyGulf Foods — site content. Edited from the admin panel; you can also edit by hand.\nconst SITE_DATA = ' + JSON.stringify(d, null, 2) + ';\n';
+const serI18n = t => '// EgyGulf Foods — page texts (ar/en). Edited from the admin panel; you can also edit by hand.\nconst I18N = ' + JSON.stringify(t, null, 2) + ';\n';
 function evalFile(text, name){
   // these files are our own site content; evaluate them the same way the site does
   return new Function(text + '\n;return typeof ' + name + ' !== "undefined" ? ' + name + ' : undefined;')();
@@ -153,6 +153,8 @@ function loginErrorText(e){
 
 async function start(){
   const saved = loadSaved();
+  // the site moved from the "web" repo to "egygulf-food"
+  if (saved && saved.owner === 'kareemagamy9990-max' && saved.repo === 'web') saved.repo = 'egygulf-food';
   if (saved && saved.token){
     Object.assign(A, saved);
     try { await connect(); openApp(); return; }

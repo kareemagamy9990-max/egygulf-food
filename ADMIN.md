@@ -1,6 +1,6 @@
 # لوحة التحكم — EgyGulf Foods
 
-افتح `https://www.egygulf-foods.com/admin.html` (أو `/admin.html` على أي دومين للموقع).
+افتح لينك لوحة التحكم السري اللي معاك (مش متكتب هنا عمدًا).
 
 ## أول مرة: عمل GitHub Token
 1. ادخل GitHub بالحساب صاحب الريبو ← https://github.com/settings/personal-access-tokens/new

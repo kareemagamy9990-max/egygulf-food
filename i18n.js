@@ -1,4 +1,4 @@
-// EgyGulf Foods — page texts (ar/en). Edited from /admin.html; you can also edit by hand.
+// EgyGulf Foods — page texts (ar/en). Edited from the admin panel; you can also edit by hand.
 const I18N = {
   "ar": {
     "util.location": "كيلو 90 طريق طنطا–القاهرة/الإسكندرية الزراعي",

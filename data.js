@@ -1,4 +1,4 @@
-// EgyGulf Foods — site content. Edited from /admin.html; you can also edit by hand.
+// EgyGulf Foods — site content. Edited from the admin panel; you can also edit by hand.
 const SITE_DATA = {
   "settings": {
     "siteUrl": "https://www.egygulf-foods.com",
