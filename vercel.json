@@ -14,6 +14,8 @@
     { "source": "/brands.html", "destination": "/products.html", "permanent": true },
     { "source": "/products-candy.html", "destination": "/products.html?cat=candy", "permanent": true },
     { "source": "/products-snacks.html", "destination": "/products.html?cat=snacks", "permanent": true },
+    { "source": "/brands/bravo.html", "destination": "/brands/lightsugarfree.html", "permanent": true },
+    { "source": "/ar/brands/bravo.html", "destination": "/ar/brands/lightsugarfree.html", "permanent": true },
     { "source": "/index.html", "destination": "/", "permanent": true },
     { "source": "/ar/index.html", "destination": "/ar/", "permanent": true }
   ],

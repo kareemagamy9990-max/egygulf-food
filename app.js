@@ -39,7 +39,7 @@
   }
 
   /* ---------- SEO: page title + description follow the visitor's language ---------- */
-  const PAGE_META = {"index": {"en": ["EgyGulf Foods | Egyptian Snacks & Candy Manufacturer & Exporter", "Egyptian manufacturer & exporter since 2004: baked snacks, lollipops, gum, candy, pasta and sauces. HALAL, ISO 22000, FDA. Exporting to 40+ countries."], "ar": ["إيجي جالف فودز | مصنع ومصدّر سناكس وحلويات ومكرونة وصوصات مصري", "إيجي جالف فودز مصنع ومصدّر مصري منذ 2004: سناكس مخبوزة، لولي بوب، لبان، حلويات، مكرونة وصوصات. حلال وISO 22000 وFDA، وتصدير لأكثر من 40 دولة."]}, "about": {"en": ["About EgyGulf Foods | Egyptian Food Manufacturer Since 2004", "EgyGulf Foods since 2004: from Delta Foods Industries to an international Egyptian food maker, first with oven-baked snacks in Egypt, in 40+ countries."], "ar": ["من نحن | إيجي جالف فودز — مصنع أغذية مصري منذ 2004", "قصة إيجي جالف فودز من دلتا فودز إندستريز 2004 لشركة مصرية دولية: أول سناكس مخبوزة في مصر، ومنتجاتنا في أكثر من 40 دولة."]}, "products": {"en": ["Snacks, Candy, Pasta & Sauces Brands | EgyGulf Foods", "EgyGulf Foods brands: ChillOut, Special and Crazy snacks; Light Pop, Honey, MOJO and Tutti Lolly candy; Bronto pasta and Hevory sauces."], "ar": ["براندات السناكس والحلويات والمكرونة والصوصات | إيجي جالف فودز", "براندات إيجي جالف فودز: شيل آوت وسبيشيال وكريزي للسناكس، لايت بوب وهني وموجو وتوتي لولي للحلويات، مكرونة برونتو وصوصات هيفوري."]}, "certifications": {"en": ["Quality & Certifications | HALAL, ISO 22000, FDA — EgyGulf Foods", "EgyGulf Foods quality and food-safety certifications: HALAL, ISO 22000, ISO 45001, ISO 9001, HACCP and FDA registration covering every production line."], "ar": ["الجودة والاعتماد | حلال، ISO 22000، HACCP، FDA — إيجي جالف فودز", "شهادات الجودة وسلامة الغذاء لإيجي جالف فودز: حلال، ISO 22000، ISO 45001، ISO 9001، HACCP، وتسجيل FDA على كل خطوط الإنتاج."]}, "export": {"en": ["Export & Global Reach | 40+ Countries — EgyGulf Foods", "EgyGulf Foods exports to 40+ countries in Europe, Africa, the Middle East, Asia and the Americas: shipping, documents and private label handled."], "ar": ["التصدير والانتشار الدولي | أكثر من 40 دولة — إيجي جالف فودز", "إيجي جالف فودز بتصدّر لأكثر من 40 دولة في أوروبا وأفريقيا والشرق الأوسط وآسيا والأمريكتين، بفريق تصدير للشحن والمستندات والتصنيع الخاص."]}, "contact": {"en": ["Contact & Request a Quote — EgyGulf Foods", "Contact the EgyGulf Foods export team for prices, samples and private label: email, phone or visit our factory in Tanta, Egypt."], "ar": ["تواصل معنا واطلب عرض سعر — إيجي جالف فودز", "تواصل مع فريق التصدير في إيجي جالف فودز للأسعار والعينات والتصنيع الخاص: إيميل أو تليفون أو زيارة المصنع في كيلو 90 طريق طنطا الزراعي."]}, "offers": {"en": ["Offers & Deals — EgyGulf Foods", "Exclusive offers and discounts on EgyGulf Foods snacks, candy, pasta and sauces for registered customers."], "ar": ["العروض — إيجي جالف فودز", "عروض وخصومات حصرية على سناكس وحلويات ومكرونة وصوصات إيجي جالف فودز للعملاء المسجّلين."]}, "brand": {"en": ["Our Brands — EgyGulf Foods", "EgyGulf Foods brand catalogue: every product and flavor."], "ar": ["براندتنا — إيجي جالف فودز", "كتالوج براندات إيجي جالف فودز بكل المنتجات والنكهات."]}};
+  const PAGE_META = {"index": {"en": ["EgyGulf Foods | Egyptian Snacks & Candy Manufacturer & Exporter", "Egyptian manufacturer & exporter since 2004: baked snacks, lollipops, gum, candy, pasta and sauces. HALAL, ISO 22000, FDA. Exporting to 40+ countries."], "ar": ["إيجي جالف فودز | مصنع ومصدّر سناكس وحلويات ومكرونة وصوصات مصري", "إيجي جالف فودز مصنع ومصدّر مصري منذ 2004: سناكس مخبوزة، لولي بوب، لبان، حلويات، مكرونة وصوصات. حلال وISO 22000 وFDA، وتصدير لأكثر من 40 دولة."]}, "about": {"en": ["About EgyGulf Foods | Egyptian Food Manufacturer Since 2004", "EgyGulf Foods since 2004: from Delta Foods Industries to an international Egyptian food maker, first with oven-baked snacks in Egypt, in 40+ countries."], "ar": ["من نحن | إيجي جالف فودز | مصنع أغذية مصري منذ 2004", "قصة إيجي جالف فودز من دلتا فودز إندستريز 2004 لشركة مصرية دولية: أول سناكس مخبوزة في مصر، ومنتجاتنا في أكثر من 40 دولة."]}, "products": {"en": ["Snacks, Candy, Pasta & Sauces Brands | EgyGulf Foods", "EgyGulf Foods brands: ChillOut, Special and Crazy snacks; Light Pop, Honey, MOJO and Tutti Lolly candy; Bronto pasta and Hevory sauces."], "ar": ["علامات السناكس والحلويات والمكرونة والصوصات | إيجي جالف فودز", "براندات إيجي جالف فودز: شيل آوت وسبيشيال وكريزي للسناكس، لايت بوب وهني وموجو وتوتي لولي للحلويات، مكرونة برونتو وصوصات هيفوري."]}, "certifications": {"en": ["Quality & Certifications | HALAL, ISO 22000, FDA | EgyGulf Foods", "EgyGulf Foods quality and food-safety certifications: HALAL, ISO 22000, ISO 45001, ISO 9001, HACCP and FDA registration covering every production line."], "ar": ["الجودة والاعتماد | حلال، ISO 22000، HACCP، FDA | إيجي جالف فودز", "شهادات الجودة وسلامة الغذاء لإيجي جالف فودز: حلال، ISO 22000، ISO 45001، ISO 9001، HACCP، وتسجيل FDA على كل خطوط الإنتاج."]}, "export": {"en": ["Export & Global Reach | 40+ Countries | EgyGulf Foods", "EgyGulf Foods exports to 40+ countries in Europe, Africa, the Middle East, Asia and the Americas: shipping, documents and private label handled."], "ar": ["التصدير والانتشار الدولي | أكثر من 40 دولة | إيجي جالف فودز", "إيجي جالف فودز بتصدّر لأكثر من 40 دولة في أوروبا وأفريقيا والشرق الأوسط وآسيا والأمريكتين، بفريق تصدير للشحن والمستندات والتصنيع الخاص."]}, "contact": {"en": ["Contact & Request a Quote | EgyGulf Foods", "Contact the EgyGulf Foods export team for prices, samples and private label: email, phone or visit our factory in Tanta, Egypt."], "ar": ["تواصل معنا واطلب عرض سعر | إيجي جالف فودز", "تواصل مع فريق التصدير في إيجي جالف فودز للأسعار والعينات والتصنيع الخاص: إيميل أو تليفون أو زيارة المصنع في كيلو 90 طريق طنطا الزراعي."]}, "offers": {"en": ["Offers & Deals | EgyGulf Foods", "Exclusive offers and discounts on EgyGulf Foods snacks, candy, pasta and sauces for registered customers."], "ar": ["العروض | إيجي جالف فودز", "عروض وخصومات حصرية على سناكس وحلويات ومكرونة وصوصات إيجي جالف فودز للعملاء المسجّلين."]}, "brand": {"en": ["Our Brands | EgyGulf Foods", "EgyGulf Foods brand catalogue: every product and flavor."], "ar": ["علاماتنا | إيجي جالف فودز", "كتالوج براندات إيجي جالف فودز بكل المنتجات والنكهات."]}};
   const pageKey = /\/brands\//.test(location.pathname) ? 'brand'
     : ((location.pathname.split('/').pop() || 'index.html').replace(/\.html$/,'') || 'index');
   function setMeta(sel, attr, val){ const el = document.querySelector(sel); if (el && val) el.setAttribute(attr, val); }
@@ -133,9 +133,10 @@
     // count up once when the numbers scroll into view (years like 2004 count from 1990)
     const run = el => {
       const target = parseInt(el.dataset.count, 10); if (!target || el.dataset.done) return;
+      const suffix = String(el.dataset.count).replace(/^\d+/, '');
       el.dataset.done = '1'; const from = target > 1900 ? 1990 : 0; const t0 = performance.now(), dur = 1200;
       const step = now => { const k = Math.min(1, (now - t0) / dur); const e = 1 - Math.pow(1 - k, 3);
-        el.textContent = Math.round(from + (target - from) * e); if (k < 1) requestAnimationFrame(step); };
+        el.textContent = Math.round(from + (target - from) * e) + (k < 1 ? '' : suffix); if (k < 1) requestAnimationFrame(step); };
       requestAnimationFrame(step);
     };
     if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
@@ -367,7 +368,7 @@
         <div class="soon-text">
           <span class="soon-eyebrow">${l === 'ar' ? 'حصريًا ✦ منتج جديد' : 'Exclusive ✦ New product'}</span>
           <h4>${esc(pick(p.name,l))}</h4>
-          <p>${esc(pick(p.teaser,l)) || (l === 'ar' ? 'جاهزين لحاجة جديدة؟ استنونا قريب جدًا.' : 'Something new is on its way — stay tuned.')}</p>
+          <p>${esc(pick(p.teaser,l)) || (l === 'ar' ? 'منتج جديد قريبًا، ترقبوه.' : 'Something new is on its way. Stay tuned.')}</p>
         </div>
         <span class="soon-pill"><span class="soon-dot"></span>${l === 'ar' ? 'قريبًا' : 'Coming soon'}</span>
       </div>`;
@@ -381,7 +382,7 @@
       const hasGallery = flavors.length > 0;
       const clickable = hasGallery || Boolean(pick(p.sizes,l) || pick(p.details,l));
       const moreLabel = hasGallery
-        ? (l === 'ar' ? 'عرض النكهات' : 'View flavors')
+        ? (l === 'ar' ? 'عرض النكهات' : 'View flavours')
         : (clickable ? (l === 'ar' ? 'التفاصيل' : 'View details') : '');
       return `
       <div class="product-card${clickable ? ' has-gallery' : ''}" ${clickable ? `data-product-idx="${idx}" tabindex="0" role="button"` : ''}>
@@ -440,7 +441,7 @@
         <div class="hub-body">
           <div class="hub-name">
             <h3>${esc(pick(b.name,l))}</h3>
-            <span class="hub-go">${l === 'ar' ? 'شوف المنتجات' : 'View products'}</span>
+            <span class="hub-go">${l === 'ar' ? 'عرض المنتجات' : 'View products'}</span>
           </div>
           <span class="hub-arrow">${arrow}</span>
         </div>
@@ -485,7 +486,7 @@
       const b = brands.find(x => x.key === key);
       if (!b) { location.replace(BASE + 'products.html'); return; }
       const bUrl = `${SITE}${BASE}brands/${encodeURIComponent(b.key)}.html`;
-      applyMeta(l, [ l === 'ar' ? `${pick(b.name,l)} | ${catLabel(b.category)} — إيجي جالف فودز` : `${pick(b.name,l)} ${catLabel(b.category)} | EgyGulf Foods`, pick(b.desc,l) ]);
+      applyMeta(l, [ l === 'ar' ? `${pick(b.name,l)} | ${catLabel(b.category)} | إيجي جالف فودز` : `${pick(b.name,l)} ${catLabel(b.category)} | EgyGulf Foods`, pick(b.desc,l) ]);
       setMeta('link[rel="canonical"]','href',bUrl); setMeta('meta[property="og:url"]','content',bUrl);
       if (b.logo) { setMeta('meta[property="og:image"]','content',absUrl(b.logo)); setMeta('meta[name="twitter:image"]','content',absUrl(b.logo)); }
       const isLight = hex => { const m = /^#?([0-9a-f]{6})$/i.exec(hex || ''); if (!m) return false;
@@ -499,7 +500,7 @@
           <span class="hub-dots" aria-hidden="true"></span>
           <div class="container brand-hero-inner">
             <div class="brand-hero-text">
-              <a class="brand-back has-arrow back" href="${BASE}products.html?cat=${esc(b.category)}">${l === 'ar' ? 'كل البراندات' : 'All brands'}</a>
+              <a class="brand-back has-arrow back" href="${BASE}products.html?cat=${esc(b.category)}">${l === 'ar' ? 'كل العلامات' : 'All brands'}</a>
               <span class="brand-hero-cat">${esc(catLabel(b.category))}</span>
               <h1>${esc(pick(b.name,l))}</h1>
               <p>${esc(pick(b.desc,l))}</p>
@@ -508,7 +509,7 @@
           </div>
         </section>
         ${live.length > 1 ? `
-        <nav class="bp-nav" id="bpNav" style="--brand:${esc(b.color)}" aria-label="${l === 'ar' ? 'منتجات البراند' : 'Brand products'}">
+        <nav class="bp-nav" id="bpNav" style="--brand:${esc(b.color)}" aria-label="${l === 'ar' ? 'منتجات العلامة' : 'Brand products'}">
           <div class="container bp-nav-inner">
             <span class="bp-nav-label">${l === 'ar' ? `${live.length} منتجات` : `${live.length} products`}</span>
             <div class="bp-nav-list">${live.map((p, i) => {
@@ -540,7 +541,7 @@
                   </figure>`).join('')}</div>` : ''}
                 ${i < live.length - 1 ? `<a href="#bp-${i + 1}" class="bp-next" style="--brand:${esc(b.color)}">
                   ${shotsOf(live[i + 1])[0] ? `<img src="${esc(shotsOf(live[i + 1])[0].img)}" alt="" loading="lazy">` : ''}
-                  <span class="bp-next-text"><small>${l === 'ar' ? 'المنتج اللي بعده' : 'Next product'}</small><b>${esc(pick(live[i + 1].name,l))}</b></span>
+                  <span class="bp-next-text"><small>${l === 'ar' ? 'المنتج التالي' : 'Next product'}</small><b>${esc(pick(live[i + 1].name,l))}</b></span>
                   <span class="bp-next-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span>
                 </a>` : ''}
               </div>`;
@@ -551,7 +552,7 @@
         ${others.length ? `
         <section class="brand-others">
           <div class="container">
-            <h3>${l === 'ar' ? 'براندات تانية' : 'More brands'}</h3>
+            <h3>${l === 'ar' ? 'علامات أخرى' : 'More brands'}</h3>
             <div class="brand-others-row">${others.map(x => `
               <a href="${BASE}brands/${encodeURIComponent(x.key)}.html" style="--brand:${esc(x.color)}" title="${esc(pick(x.name,l))}">
                 ${x.logo ? `<img src="${esc(x.logo)}" alt="${esc(pick(x.name,l))}" loading="lazy">` : esc(pick(x.name,l))}
@@ -601,7 +602,7 @@
     const chairman = document.querySelector('section.chairman');
     if (chairman) {
       const nameEl = chairman.querySelector('[data-i18n="chairman.name"]');
-      const placeholder = nameEl && /^\s*\[/.test(nameEl.textContent);
+      const placeholder = nameEl && (/^\s*\[/.test(nameEl.textContent) || !nameEl.textContent.trim());
       if (nameEl) nameEl.style.display = placeholder ? 'none' : '';
       const photo = chairman.querySelector('.chairman-photo');
       chairman.classList.toggle('no-photo', !!photo && !photo.classList.contains('has-photo'));
@@ -707,9 +708,9 @@
       const phone = offersForm.phone.value.trim();
       const email = offersForm.email.value.trim();
       status.className = 'form-status form-status-error';
-      if (name.length < 2) { status.textContent = msg('اكتب اسمك.', 'Please enter your name.'); offersForm.name.focus(); return; }
-      if (phone.replace(/\D/g, '').length < 8) { status.textContent = msg('اكتب رقم موبايل صحيح.', 'Please enter a valid phone number.'); offersForm.phone.focus(); return; }
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { status.textContent = msg('اكتب إيميل صحيح.', 'Please enter a valid email.'); offersForm.email.focus(); return; }
+      if (name.length < 2) { status.textContent = msg('يرجى كتابة الاسم.', 'Please enter your name.'); offersForm.name.focus(); return; }
+      if (phone.replace(/\D/g, '').length < 8) { status.textContent = msg('يرجى إدخال رقم هاتف صحيح.', 'Please enter a valid phone number.'); offersForm.phone.focus(); return; }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { status.textContent = msg('يرجى إدخال بريد إلكتروني صحيح.', 'Please enter a valid email.'); offersForm.email.focus(); return; }
 
       status.textContent = ''; status.className = 'form-status';
       const fields = { name, phone, email, lang, page: location.pathname, time: new Date().toISOString() };
@@ -779,10 +780,10 @@
         });
         if (!res.ok) throw new Error('bad status');
         form.reset();
-        status.textContent = lang === 'ar' ? 'تم الإرسال بنجاح، هنتواصل معاك قريباً.' : 'Sent successfully — we\'ll be in touch soon.';
+        status.textContent = lang === 'ar' ? 'تم إرسال طلبك بنجاح، وسيتواصل معك فريقنا قريبًا.' : 'Sent successfully. We\'ll be in touch soon.';
         status.classList.add('form-status-success');
       } catch (err) {
-        status.textContent = lang === 'ar' ? 'حصل خطأ أثناء الإرسال، حاول تاني.' : 'Something went wrong — please try again.';
+        status.textContent = lang === 'ar' ? 'حدث خطأ أثناء الإرسال، يرجى المحاولة مرة أخرى.' : 'Something went wrong. Please try again.';
         status.classList.add('form-status-error');
       } finally {
         if (submitBtn) { submitBtn.disabled = false; submitBtn.innerHTML = submitLabel; }
@@ -873,9 +874,9 @@
       '<span class="fc-label">واتساب <b>01554052642</b></span></a>' +
     '<a class="fc-btn fc-mail" href="mailto:export@egygulf-foods.com" title="Email" aria-label="Email">' +
       '<span class="fc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg></span>' +
-      '<span class="fc-label">ايميل <b>export@egygulf-foods.com</b></span></a>' +
-    '<a class="fc-btn fc-comp" href="https://wa.me/201222574360" target="_blank" rel="noopener" title="شكاوي ومقترحات 01222574360" aria-label="شكاوي ومقترحات 01222574360">' +
+      '<span class="fc-label">البريد الإلكتروني <b>export@egygulf-foods.com</b></span></a>' +
+    '<a class="fc-btn fc-comp" href="https://wa.me/201222574360" target="_blank" rel="noopener" title="الشكاوى والمقترحات 01222574360" aria-label="الشكاوى والمقترحات 01222574360">' +
       '<span class="fc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span>' +
-      '<span class="fc-label">شكاوي ومقترحات <b>01222574360</b></span></a>';
+      '<span class="fc-label">الشكاوى والمقترحات <b>01222574360</b></span></a>';
   document.body.appendChild(wrap);
 })();

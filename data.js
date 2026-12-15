@@ -21,7 +21,7 @@ const SITE_DATA = {
     "heroMosaic": "images/products-mosaic-hd-v2.webp",
     "snacksMosaic": "images/snacks-mosaic.webp",
     "candyMosaic": "images/candy-lineup-v5.webp",
-    "aboutImage": "images/logo.png",
+    "aboutImage": "images/events/expo-2026-team.webp",
     "chairmanPhoto": "",
     "expoVideo": "images/videos/expo-booth.mp4"
   },
@@ -48,7 +48,7 @@ const SITE_DATA = {
       }
     },
     {
-      "value": "40",
+      "value": "40+",
       "label": {
         "ar": "دولة تصدير",
         "en": "Export countries"
@@ -226,8 +226,8 @@ const SITE_DATA = {
         "en": "ChillOut"
       },
       "desc": {
-        "ar": "سناكس وشيبس مخبوز غير مقلي: أوت شيبس، فاير فينجرز، بوفس، فشار جورميه، وسوداني مغطى — بـ70% دهون أقل.",
-        "en": "Baked, never-fried snacks: oat chips, fire fingers, puffs, gourmet popcorn and coated peanuts — 70% less fat."
+        "ar": "سناكس وشيبس مخبوزة غير مقلية: أوت شيبس، فاير فينجرز، بافس، فشار جورميه، وفول سوداني مغطى، بدهون أقل بنسبة 70%.",
+        "en": "Baked, never-fried snacks: oat chips, fire fingers, puffs, gourmet popcorn and coated peanuts, with 70% less fat."
       },
       "tag": {
         "ar": "سناكس وشيبس",
@@ -271,8 +271,8 @@ const SITE_DATA = {
         "en": "Bozo"
       },
       "desc": {
-        "ar": "بافس بنكهات جريئة من علامة برافو، تعبئة أكياس عملية.",
-        "en": "Bold-flavoured puffs from the Bravo brand, in practical bag packs."
+        "ar": "بافس ذرة كبيرة بنكهات قوية في أكياس عملية.",
+        "en": "Big corn puffs in bold flavours, in practical bag packs."
       },
       "tag": {
         "ar": "بافس",
@@ -293,8 +293,8 @@ const SITE_DATA = {
         "en": "Crazy"
       },
       "desc": {
-        "ar": "كريسبس وفرايدو ذرة مقرمشة بنكهات متعددة من علامة زجزاج.",
-        "en": "Crispy corn crisps and Frido snacks in multiple flavours from Zegzag."
+        "ar": "كريسبس ذرة مقرمشة وفرايدو بنكهات متعددة.",
+        "en": "Crunchy corn crisps and Frido snacks in a range of flavours."
       },
       "tag": {
         "ar": "كريسبس وفرايدو",
@@ -333,7 +333,7 @@ const SITE_DATA = {
       },
       "logo": "images/brands/honey.webp",
       "name": {
-        "ar": "هَني",
+        "ar": "هني",
         "en": "Honey"
       },
       "desc": {
@@ -390,7 +390,7 @@ const SITE_DATA = {
       }
     },
     {
-      "key": "bravo",
+      "key": "lightsugarfree",
       "category": "candy",
       "color": "#EE5A24",
       "init": {
@@ -425,8 +425,8 @@ const SITE_DATA = {
         "en": "Bronto"
       },
       "desc": {
-        "ar": "مكرونة برونتو، أصل المكرونة — مصنوعة من مكونات طبيعية 100% وبتستوي في 5 دقايق.",
-        "en": "Bronto pasta — made from 100% natural ingredients and ready in 5 minutes."
+        "ar": "مكرونة برونتو مصنوعة من مكونات طبيعية 100%، وتنضج في 5 دقائق.",
+        "en": "Bronto pasta, made from 100% natural ingredients and ready in 5 minutes."
       },
       "tag": {
         "ar": "مكرونة",
@@ -447,8 +447,8 @@ const SITE_DATA = {
         "en": "Hevory"
       },
       "desc": {
-        "ar": "صوصات هيفوري — طعم متقن في كل عبوة: باربيكيو، مايونيز، رانش، ألف جزيرة ومسطردة.",
-        "en": "Hevory sauces — perfectly crafted taste: BBQ, mayonnaise, ranch, thousand island and mustard."
+        "ar": "صوصات هيفوري: باربيكيو، مايونيز، رانش، ثاوزند آيلاند، ومسطردة.",
+        "en": "Hevory sauces: BBQ, mayonnaise, ranch, thousand island and mustard."
       },
       "tag": {
         "ar": "صوصات",
@@ -474,7 +474,7 @@ const SITE_DATA = {
       },
       "details": {
         "ar": "شيبس شوفان مخبوز غير مقلي، بـ70% دهون أقل، مصنوع من حبوب كاملة وغني بالبروتين والألياف.",
-        "en": "Baked, never-fried oat chips with 70% less fat, made with whole grains and high in protein and fibers."
+        "en": "Baked, never-fried oat chips with 70% less fat, made from whole grains and high in protein and fibre."
       },
       "flavors": [
         {
@@ -502,7 +502,7 @@ const SITE_DATA = {
           "img": "images/smokey-bbq.webp",
           "name": {
             "ar": "باربكيو مدخن",
-            "en": "Smokey BBQ"
+            "en": "Smoky BBQ"
           }
         },
         {
@@ -551,8 +551,8 @@ const SITE_DATA = {
         "en": "50-60g, bag pack (15 bags)"
       },
       "details": {
-        "ar": "مقرمشات ذرة مخفوفة غير مقلية بنكهات حارة جريئة.",
-        "en": "Puffed, never-fried corn crisps in bold spicy flavours."
+        "ar": "مقرمشات ذرة منفوخة غير مقلية بنكهات حارة قوية.",
+        "en": "Puffed, never-fried corn crisps in bold, spicy flavours."
       },
       "flavors": [
         {
@@ -565,7 +565,7 @@ const SITE_DATA = {
         {
           "img": "images/fire-fingers-spicy-salsa.webp",
           "name": {
-            "ar": "طاطة حارة",
+            "ar": "صلصة حارة",
             "en": "Spicy Salsa"
           }
         },
@@ -593,7 +593,7 @@ const SITE_DATA = {
         {
           "img": "images/fire-fingers-spicy-chicken.webp",
           "name": {
-            "ar": "دجاج سامبينج حار",
+            "ar": "دجاج حار",
             "en": "Spicy Chicken"
           }
         }
@@ -623,14 +623,14 @@ const SITE_DATA = {
           "img": "images/crunchy-corn-fingers-spice-lemon.webp",
           "name": {
             "ar": "ليمون حار",
-            "en": "Spice Lemon"
+            "en": "Spicy Lemon"
           }
         },
         {
           "img": "images/crunchy-corn-fingers-barbeque.webp",
           "name": {
             "ar": "باربكيو",
-            "en": "Barbeque"
+            "en": "Barbecue"
           }
         },
         {
@@ -658,14 +658,14 @@ const SITE_DATA = {
           "img": "images/crunchy-corn-fingers-shrimps.webp",
           "name": {
             "ar": "جمبري",
-            "en": "Shrimps"
+            "en": "Shrimp"
           }
         },
         {
           "img": "images/crunchy-corn-fingers-tomatoes.webp",
           "name": {
             "ar": "طماطم",
-            "en": "Tomatoes"
+            "en": "Tomato"
           }
         }
       ]
@@ -795,7 +795,7 @@ const SITE_DATA = {
         {
           "img": "images/crazy-crisps-popcorn-korean-mixture.webp",
           "name": {
-            "ar": "كوريان مكستشر",
+            "ar": "خلطة كورية",
             "en": "Korean Mixture"
           }
         },
@@ -903,7 +903,7 @@ const SITE_DATA = {
           "img": "images/gourmet-popcorn-sweet-chili.webp",
           "name": {
             "ar": "فلفل حلو حار",
-            "en": "Sweet Chili"
+            "en": "Sweet Chilli"
           }
         },
         {
@@ -973,21 +973,21 @@ const SITE_DATA = {
         "en": "50-60g, bag pack (15 bags)"
       },
       "details": {
-        "ar": "بافس ذرة مخبوزة في الفرن غير مقلية، بطعم ذهبي حقيقي.",
-        "en": "Oven-baked, never-fried corn puffs with the real golden taste."
+        "ar": "بافس ذرة مخبوزة في الفرن وغير مقلية، بطعم غني.",
+        "en": "Oven-baked, never-fried corn puffs with a rich, golden taste."
       },
       "flavors": [
         {
           "img": "images/puffs-creamy-onion.webp",
           "name": {
-            "ar": "كريمي أونيون",
+            "ar": "بصل بالكريمة",
             "en": "Creamy Onion"
           }
         },
         {
           "img": "images/puffs-melted-cheese.webp",
           "name": {
-            "ar": "جبنة ذايبة",
+            "ar": "جبنة ذائبة",
             "en": "Melted Cheese"
           }
         },
@@ -1038,7 +1038,7 @@ const SITE_DATA = {
           "img": "images/special-puffs-shrimps.webp",
           "name": {
             "ar": "جمبري متبل",
-            "en": "Seasoned Shrimps"
+            "en": "Seasoned Shrimp"
           }
         },
         {
@@ -1160,14 +1160,14 @@ const SITE_DATA = {
           "img": "images/crazy-crisps-shrimps.webp",
           "name": {
             "ar": "جمبري",
-            "en": "Shrimps"
+            "en": "Shrimp"
           }
         },
         {
           "img": "images/crazy-crisps-tomatoes.webp",
           "name": {
             "ar": "طماطم",
-            "en": "Tomatoes"
+            "en": "Tomato"
           }
         },
         {
@@ -1195,14 +1195,14 @@ const SITE_DATA = {
         "en": "15g, bag pack (100 bags)"
       },
       "details": {
-        "ar": "كريسبس كرينكل بنكهات جريئة ومتنوعة من زجزاج.",
-        "en": "Crinkle-cut crisps in bold, varied flavours from Zegzag."
+        "ar": "كريسبس كرينكل مموجة بنكهات قوية ومتنوعة.",
+        "en": "Crinkle-cut crisps in a range of bold flavours."
       },
       "flavors": [
         {
           "img": "images/crazy-frido-korean-mixture.webp",
           "name": {
-            "ar": "كوريان مكستشر",
+            "ar": "خلطة كورية",
             "en": "Korean Mixture"
           }
         },
@@ -1231,8 +1231,8 @@ const SITE_DATA = {
     },
     {
       "name": {
-        "ar": "مصاصة فواكه",
-        "en": "Fruits Lollipop"
+        "ar": "مصاصات فواكه",
+        "en": "Fruit Lollipops"
       },
       "brand": {
         "ar": "لايت بوب",
@@ -1248,8 +1248,8 @@ const SITE_DATA = {
         {
           "img": "images/lp-lollipop-mix-bag-hd.webp",
           "name": {
-            "ar": "كيس ميكس فليفرز",
-            "en": "Mix Flavors Bag"
+            "ar": "كيس نكهات مشكلة",
+            "en": "Mixed Flavours Bag"
           }
         },
         {
@@ -1262,15 +1262,15 @@ const SITE_DATA = {
         {
           "img": "images/lp-fruits-bag-red.webp",
           "name": {
-            "ar": "كيس فروتس – أحمر",
-            "en": "Fruits Bag – Red"
+            "ar": "كيس فواكه – أحمر",
+            "en": "Fruit Bag – Red"
           }
         },
         {
           "img": "images/lp-fruits-bag-yellow.webp",
           "name": {
-            "ar": "كيس فروتس – أصفر",
-            "en": "Fruits Bag – Yellow"
+            "ar": "كيس فواكه – أصفر",
+            "en": "Fruit Bag – Yellow"
           }
         },
         {
@@ -1311,7 +1311,7 @@ const SITE_DATA = {
         {
           "img": "images/lp-lollipop-car.webp",
           "name": {
-            "ar": "عربية 80 قطعة",
+            "ar": "عربة عرض 80 قطعة",
             "en": "Car Display – 80 pcs"
           }
         },
@@ -1426,8 +1426,8 @@ const SITE_DATA = {
         {
           "img": "images/tutti-mix-bag-v3.webp",
           "name": {
-            "ar": "كيس ميكس فليفرز",
-            "en": "Mix Flavors Bag"
+            "ar": "كيس نكهات مشكلة",
+            "en": "Mixed Flavours Bag"
           }
         },
         {
@@ -1498,8 +1498,8 @@ const SITE_DATA = {
     },
     {
       "name": {
-        "ar": "توتي لولي ميكس فليفرز",
-        "en": "Tutti Lolly Mix Flavors"
+        "ar": "توتي لولي بنكهات مشكلة",
+        "en": "Tutti Lolly Mixed Flavours"
       },
       "brand": {
         "ar": "توتي لولي",
@@ -1529,7 +1529,7 @@ const SITE_DATA = {
           "img": "images/lightpop-fruits-bonbon.webp",
           "name": {
             "ar": "فواكه – كيس",
-            "en": "Fruits – Bag"
+            "en": "Fruit – Bag"
           }
         },
         {
@@ -1557,7 +1557,7 @@ const SITE_DATA = {
           "img": "images/lp-bonbon-boxes.webp",
           "name": {
             "ar": "علب بالنكهات",
-            "en": "Flavor Boxes"
+            "en": "Flavour Boxes"
           }
         },
         {
@@ -1571,7 +1571,7 @@ const SITE_DATA = {
           "img": "images/lp-bonbon-jars.webp",
           "name": {
             "ar": "برطمانات بالنكهات",
-            "en": "Flavor Jars"
+            "en": "Flavour Jars"
           }
         }
       ],
@@ -1579,11 +1579,11 @@ const SITE_DATA = {
     },
     {
       "name": {
-        "ar": "لبان هَني",
+        "ar": "لبان هني",
         "en": "Honey Gum"
       },
       "brand": {
-        "ar": "هَني",
+        "ar": "هني",
         "en": "Honey"
       },
       "color": "#201C63",
@@ -1681,7 +1681,7 @@ const SITE_DATA = {
           "img": "images/honey-gum-mix.webp",
           "name": {
             "ar": "نكهات مشكلة",
-            "en": "Mix Flavors"
+            "en": "Mixed Flavours"
           }
         },
         {
@@ -1694,8 +1694,8 @@ const SITE_DATA = {
         {
           "img": "images/honey-box-top.webp",
           "name": {
-            "ar": "علبة – من فوق",
-            "en": "Box – Top View"
+            "ar": "علبة (منظر علوي)",
+            "en": "Box (top view)"
           }
         }
       ],
@@ -1734,7 +1734,7 @@ const SITE_DATA = {
         {
           "img": "images/light-sf-honey-gum-bag.webp",
           "name": {
-            "ar": "هَني لايت لبان – كيس",
+            "ar": "هني لايت لبان – كيس",
             "en": "Honey Light Gum – Pouch"
           }
         },
@@ -1755,7 +1755,7 @@ const SITE_DATA = {
         {
           "img": "images/light-sf-honey-gum-pyramid.webp",
           "name": {
-            "ar": "هَني لايت لبان – هرم",
+            "ar": "هني لايت لبان – هرم",
             "en": "Honey Light Gum – Pyramid"
           }
         }
@@ -1797,8 +1797,8 @@ const SITE_DATA = {
     },
     {
       "name": {
-        "ar": "لولي بوب مِكس فليفرز",
-        "en": "Lollipop Mix Flavors"
+        "ar": "مصاصات بنكهات مشكلة",
+        "en": "Mixed Flavour Lollipops"
       },
       "hidden": true,
       "brand": {
@@ -1815,7 +1815,7 @@ const SITE_DATA = {
     {
       "name": {
         "ar": "إكلير لايت",
-        "en": "Eclair"
+        "en": "Light Eclair"
       },
       "brand": {
         "ar": "لايت بوب",
@@ -1850,14 +1850,38 @@ const SITE_DATA = {
       "color": "#C8202A",
       "category": "pasta",
       "details": {
-        "ar": "مكرونة من مكونات طبيعية 100%، بتستوي في 5 دقايق.",
+        "ar": "مكرونة من مكونات طبيعية 100%، تنضج في 5 دقائق.",
         "en": "Made from 100% natural ingredients, cooks in 5 minutes."
       },
       "flavors": [
-        { "img": "images/bronto-spaghetti.webp", "name": { "ar": "اسباجيتي", "en": "Spaghetti" } },
-        { "img": "images/bronto-penne.webp", "name": { "ar": "أقلام", "en": "Penne" } },
-        { "img": "images/bronto-elbow.webp", "name": { "ar": "هلالية", "en": "Elbow Macaroni" } },
-        { "img": "images/bronto-ditalini.webp", "name": { "ar": "قصيرة", "en": "Ditalini" } }
+        {
+          "img": "images/bronto-spaghetti.webp",
+          "name": {
+            "ar": "اسباجيتي",
+            "en": "Spaghetti"
+          }
+        },
+        {
+          "img": "images/bronto-penne.webp",
+          "name": {
+            "ar": "أقلام",
+            "en": "Penne"
+          }
+        },
+        {
+          "img": "images/bronto-elbow.webp",
+          "name": {
+            "ar": "هلالية",
+            "en": "Elbow Macaroni"
+          }
+        },
+        {
+          "img": "images/bronto-ditalini.webp",
+          "name": {
+            "ar": "قصيرة",
+            "en": "Ditalini"
+          }
+        }
       ]
     },
     {
@@ -1876,11 +1900,41 @@ const SITE_DATA = {
         "en": "250 ml squeeze bottle"
       },
       "flavors": [
-        { "img": "images/hevory-bbq.webp", "name": { "ar": "صوص الباربيكيو", "en": "BBQ Sauce" } },
-        { "img": "images/hevory-mayonnaise.webp", "name": { "ar": "كلاسيك مايونيز", "en": "Classic Mayonnaise" } },
-        { "img": "images/hevory-ranch.webp", "name": { "ar": "رانش دريسنج", "en": "Ranch Dressing" } },
-        { "img": "images/hevory-1000-island.webp", "name": { "ar": "صوص ألف جزيرة", "en": "1000 Island" } },
-        { "img": "images/hevory-mustard.webp", "name": { "ar": "مسطردة أمريكي", "en": "American Mustard" } }
+        {
+          "img": "images/hevory-bbq.webp",
+          "name": {
+            "ar": "صوص الباربيكيو",
+            "en": "BBQ Sauce"
+          }
+        },
+        {
+          "img": "images/hevory-mayonnaise.webp",
+          "name": {
+            "ar": "كلاسيك مايونيز",
+            "en": "Classic Mayonnaise"
+          }
+        },
+        {
+          "img": "images/hevory-ranch.webp",
+          "name": {
+            "ar": "رانش دريسنج",
+            "en": "Ranch Dressing"
+          }
+        },
+        {
+          "img": "images/hevory-1000-island.webp",
+          "name": {
+            "ar": "صوص ألف جزيرة",
+            "en": "1000 Island"
+          }
+        },
+        {
+          "img": "images/hevory-mustard.webp",
+          "name": {
+            "ar": "مسطردة أمريكي",
+            "en": "American Mustard"
+          }
+        }
       ]
     }
   ],
@@ -1935,8 +1989,8 @@ const SITE_DATA = {
         "en": "Europe (9)"
       },
       "value": {
-        "ar": "هولندا، إنجلترا، فرنسا، ألمانيا، رومانيا، السويد، النرويج، بلجيكا، إيطاليا",
-        "en": "Netherlands, England, France, Germany, Romania, Sweden, Norway, Belgium, Italy"
+        "ar": "هولندا، المملكة المتحدة، فرنسا، ألمانيا، رومانيا، السويد، النرويج، بلجيكا، إيطاليا",
+        "en": "Netherlands, United Kingdom, France, Germany, Romania, Sweden, Norway, Belgium, Italy"
       }
     },
     {
@@ -2233,8 +2287,8 @@ const SITE_DATA = {
     },
     {
       "name": {
-        "ar": "إنجلترا",
-        "en": "England"
+        "ar": "المملكة المتحدة",
+        "en": "United Kingdom"
       }
     },
     {
