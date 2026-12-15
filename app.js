@@ -4,10 +4,21 @@
   const S = D.settings || {};
   const IMG = D.images || {};
 
-  // Language is remembered across page loads so navigating keeps the visitor's choice.
-  let lang = 'en';
-  try { lang = localStorage.getItem('egygulf_lang') || 'en'; } catch(e) {}
-  if (lang !== 'ar' && lang !== 'en') lang = 'en';
+  // Each language has its own URLs: English at /, Arabic under /ar/ (better for search engines).
+  const IS_AR_PATH = /^\/ar(\/|$)/.test(location.pathname);
+  let lang = IS_AR_PATH || document.documentElement.getAttribute('lang') === 'ar' ? 'ar' : 'en';
+  const BASE = lang === 'ar' ? '/ar/' : '/';
+  const SITE = 'https://www.egygulf-foods.com';
+  // image paths in data.js are relative ("images/..."); make them root-relative so they work under /ar/ and /brands/
+  (function absPaths(o){
+    if (!o || typeof o !== 'object') return;
+    Object.keys(o).forEach(k => {
+      const v = o[k];
+      if (typeof v === 'string') { if (/^(images|fonts)\//.test(v)) o[k] = '/' + v; }
+      else absPaths(v);
+    });
+  })(D);
+  const absUrl = src => /^https?:/i.test(src) ? src : SITE + (src.charAt(0) === '/' ? '' : '/') + src;
 
   const esc = s => String(s == null ? '' : s)
     .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
@@ -28,8 +39,9 @@
   }
 
   /* ---------- SEO: page title + description follow the visitor's language ---------- */
-  const PAGE_META = {"index": {"en": ["EgyGulf Foods | Egyptian Snacks, Candy, Pasta & Sauces Manufacturer & Exporter", "EgyGulf Foods is an Egyptian manufacturer and exporter since 2004: baked snacks, lollipops, chewing gum, hard candy, pasta and sauces. HALAL, ISO 22000, HACCP and FDA registered, exporting to 40+ countries with private label options."], "ar": ["إيجي جالف فودز | مصنع ومصدّر سناكس وحلويات ومكرونة وصوصات مصري", "إيجي جالف فودز مصنع ومصدّر مصري منذ 2004: سناكس مخبوزة، لولي بوب، لبان، حلوى، مكرونة وصوصات. حلال وISO 22000 وHACCP وFDA، وتصدير لأكثر من 40 دولة مع تصنيع خاص."]}, "about": {"en": ["About EgyGulf Foods | Egyptian Food Manufacturer Since 2004", "The story of EgyGulf Foods, from Delta Foods Industries in 2004 to an international Egyptian food manufacturer: the first oven-baked snacks in Egypt, exported to 40+ countries."], "ar": ["من نحن | إيجي جالف فودز — مصنع أغذية مصري منذ 2004", "قصة إيجي جالف فودز، من دلتا فودز إندستريز 2004 إلى شركة مصرية دولية: أول من قدّم سناكس مخبوزة في مصر، ومنتجاتنا بتوصل لأكثر من 40 دولة."]}, "products": {"en": ["Our Brands & Products | Snacks, Candy, Pasta & Sauces — EgyGulf Foods", "Browse EgyGulf Foods brands: ChillOut, Special and Crazy snacks; Light Pop, Honey, MOJO and Tutti Lolly confectionery; Bronto pasta and Hevory sauces — every product and flavor."], "ar": ["منتجاتنا وبراندتنا | سناكس وحلويات ومكرونة وصوصات — إيجي جالف فودز", "تصفّح براندات إيجي جالف فودز: شيل آوت وسبيشيال وكريزي للسناكس، لايت بوب وهني وموجو وتوتي لولي للحلويات، مكرونة برونتو وصوصات هيفوري — بكل المنتجات والنكهات."]}, "certifications": {"en": ["Quality & Certifications | HALAL, ISO 22000, HACCP, FDA — EgyGulf Foods", "EgyGulf Foods quality and food-safety certifications: HALAL, ISO 22000, ISO 45001, ISO 9001, HACCP and FDA registration covering every production line."], "ar": ["الجودة والاعتماد | حلال، ISO 22000، HACCP، FDA — إيجي جالف فودز", "شهادات الجودة وسلامة الغذاء لإيجي جالف فودز: حلال، ISO 22000، ISO 45001، ISO 9001، HACCP، وتسجيل FDA على كل خطوط الإنتاج."]}, "export": {"en": ["Export & Global Reach | 40+ Countries — EgyGulf Foods", "EgyGulf Foods exports to 40+ countries across Europe, Africa, the Middle East, Asia and the Americas, with a direct export team handling shipping, documents and private label."], "ar": ["التصدير والانتشار الدولي | أكثر من 40 دولة — إيجي جالف فودز", "إيجي جالف فودز بتصدّر لأكثر من 40 دولة في أوروبا وأفريقيا والشرق الأوسط وآسيا والأمريكتين، بفريق تصدير مباشر للشحن والمستندات والتصنيع الخاص."]}, "contact": {"en": ["Contact & Request a Quote — EgyGulf Foods", "Contact the EgyGulf Foods export team for prices, samples and private label: email, phone or visit our factory at Kilo 90, Tanta–Cairo/Alexandria Agricultural Road, Egypt."], "ar": ["تواصل معنا واطلب عرض سعر — إيجي جالف فودز", "تواصل مع فريق التصدير في إيجي جالف فودز للأسعار والعينات والتصنيع الخاص: إيميل أو تليفون أو زيارة المصنع في كيلو 90 طريق طنطا–القاهرة/الإسكندرية الزراعي."]}, "offers": {"en": ["Offers & Deals — EgyGulf Foods", "Exclusive offers and discounts on EgyGulf Foods snacks, candy, pasta and sauces for registered customers."], "ar": ["العروض — إيجي جالف فودز", "عروض وخصومات حصرية على سناكس وحلويات ومكرونة وصوصات إيجي جالف فودز للعملاء المسجّلين."]}, "brand": {"en": ["Our Brands — EgyGulf Foods", "EgyGulf Foods brand catalogue: every product and flavor."], "ar": ["براندتنا — إيجي جالف فودز", "كتالوج براندات إيجي جالف فودز بكل المنتجات والنكهات."]}};
-  const pageKey = (location.pathname.split('/').pop() || 'index.html').replace(/\.html$/,'') || 'index';
+  const PAGE_META = {"index": {"en": ["EgyGulf Foods | Egyptian Snacks & Candy Manufacturer & Exporter", "Egyptian manufacturer & exporter since 2004: baked snacks, lollipops, gum, candy, pasta and sauces. HALAL, ISO 22000, FDA. Exporting to 40+ countries."], "ar": ["إيجي جالف فودز | مصنع ومصدّر سناكس وحلويات ومكرونة وصوصات مصري", "إيجي جالف فودز مصنع ومصدّر مصري منذ 2004: سناكس مخبوزة، لولي بوب، لبان، حلويات، مكرونة وصوصات. حلال وISO 22000 وFDA، وتصدير لأكثر من 40 دولة."]}, "about": {"en": ["About EgyGulf Foods | Egyptian Food Manufacturer Since 2004", "EgyGulf Foods since 2004: from Delta Foods Industries to an international Egyptian food maker, first with oven-baked snacks in Egypt, in 40+ countries."], "ar": ["من نحن | إيجي جالف فودز — مصنع أغذية مصري منذ 2004", "قصة إيجي جالف فودز من دلتا فودز إندستريز 2004 لشركة مصرية دولية: أول سناكس مخبوزة في مصر، ومنتجاتنا في أكثر من 40 دولة."]}, "products": {"en": ["Snacks, Candy, Pasta & Sauces Brands | EgyGulf Foods", "EgyGulf Foods brands: ChillOut, Special and Crazy snacks; Light Pop, Honey, MOJO and Tutti Lolly candy; Bronto pasta and Hevory sauces."], "ar": ["براندات السناكس والحلويات والمكرونة والصوصات | إيجي جالف فودز", "براندات إيجي جالف فودز: شيل آوت وسبيشيال وكريزي للسناكس، لايت بوب وهني وموجو وتوتي لولي للحلويات، مكرونة برونتو وصوصات هيفوري."]}, "certifications": {"en": ["Quality & Certifications | HALAL, ISO 22000, FDA — EgyGulf Foods", "EgyGulf Foods quality and food-safety certifications: HALAL, ISO 22000, ISO 45001, ISO 9001, HACCP and FDA registration covering every production line."], "ar": ["الجودة والاعتماد | حلال، ISO 22000، HACCP، FDA — إيجي جالف فودز", "شهادات الجودة وسلامة الغذاء لإيجي جالف فودز: حلال، ISO 22000، ISO 45001، ISO 9001، HACCP، وتسجيل FDA على كل خطوط الإنتاج."]}, "export": {"en": ["Export & Global Reach | 40+ Countries — EgyGulf Foods", "EgyGulf Foods exports to 40+ countries in Europe, Africa, the Middle East, Asia and the Americas: shipping, documents and private label handled."], "ar": ["التصدير والانتشار الدولي | أكثر من 40 دولة — إيجي جالف فودز", "إيجي جالف فودز بتصدّر لأكثر من 40 دولة في أوروبا وأفريقيا والشرق الأوسط وآسيا والأمريكتين، بفريق تصدير للشحن والمستندات والتصنيع الخاص."]}, "contact": {"en": ["Contact & Request a Quote — EgyGulf Foods", "Contact the EgyGulf Foods export team for prices, samples and private label: email, phone or visit our factory in Tanta, Egypt."], "ar": ["تواصل معنا واطلب عرض سعر — إيجي جالف فودز", "تواصل مع فريق التصدير في إيجي جالف فودز للأسعار والعينات والتصنيع الخاص: إيميل أو تليفون أو زيارة المصنع في كيلو 90 طريق طنطا الزراعي."]}, "offers": {"en": ["Offers & Deals — EgyGulf Foods", "Exclusive offers and discounts on EgyGulf Foods snacks, candy, pasta and sauces for registered customers."], "ar": ["العروض — إيجي جالف فودز", "عروض وخصومات حصرية على سناكس وحلويات ومكرونة وصوصات إيجي جالف فودز للعملاء المسجّلين."]}, "brand": {"en": ["Our Brands — EgyGulf Foods", "EgyGulf Foods brand catalogue: every product and flavor."], "ar": ["براندتنا — إيجي جالف فودز", "كتالوج براندات إيجي جالف فودز بكل المنتجات والنكهات."]}};
+  const pageKey = /\/brands\//.test(location.pathname) ? 'brand'
+    : ((location.pathname.split('/').pop() || 'index.html').replace(/\.html$/,'') || 'index');
   function setMeta(sel, attr, val){ const el = document.querySelector(sel); if (el && val) el.setAttribute(attr, val); }
   function applyMeta(l, over){
     const m = over || (PAGE_META[pageKey] && PAGE_META[pageKey][l]); if (!m) return;
@@ -59,11 +71,12 @@
   }
   if (langToggleBtn) {
     langToggleBtn.addEventListener('click', () => {
-      lang = lang === 'ar' ? 'en' : 'ar';
-      try { localStorage.setItem('egygulf_lang', lang); } catch(e) {}
-      updateToggleLabel();
-      applyI18n(lang);
-      renderContent(lang);
+      // go to the same page in the other language
+      const to = lang === 'ar' ? 'en' : 'ar';
+      try { localStorage.setItem('egygulf_lang', to); } catch(e) {}
+      let path = location.pathname.replace(/^\/ar(\/|$)/, '/');
+      if (to === 'ar') path = '/ar' + path;
+      location.href = path + location.search + location.hash;
     });
   }
 
@@ -285,7 +298,7 @@
 
   /* ---------- Nav: "Our Products" mega menu with every brand, grouped by category ---------- */
   function buildMega(l){
-    const link = document.querySelector('.nav-links a[href="products.html"]');
+    const link = document.querySelector('.nav-links a[href$="products.html"]');
     if (!link) return;
     let wrap = link.closest('.nav-mega-wrap');
     if (!wrap) {
@@ -304,11 +317,11 @@
     const live = (D.brands || []).filter(b => !b.hidden);
     panel.innerHTML = `<div class="nav-mega-inner">
       ${cats.map(([c, name]) => { const bs = live.filter(b => b.category === c); if (!bs.length) return '';
-        return `<div class="mega-col"><a class="mega-cat" href="products.html?cat=${c}">${esc(name)}</a>
-          <div class="mega-brands">${bs.map(b => `<a class="mega-brand" href="brand.html?b=${encodeURIComponent(b.key)}" style="--brand:${esc(b.color)}">
+        return `<div class="mega-col"><a class="mega-cat" href="${BASE}products.html?cat=${c}">${esc(name)}</a>
+          <div class="mega-brands">${bs.map(b => `<a class="mega-brand" href="${BASE}brands/${encodeURIComponent(b.key)}.html" style="--brand:${esc(b.color)}">
             <span class="mega-logo">${b.logo ? `<img src="${esc(b.logo)}" alt="" loading="lazy">` : esc(pick(b.name,l))}</span>
             <span class="mega-name">${esc(pick(b.name,l))}</span></a>`).join('')}</div></div>`; }).join('')}
-      <a class="mega-all" href="products.html">${l === 'ar' ? 'كل المنتجات' : 'All products'} <span aria-hidden="true">${l === 'ar' ? '←' : '→'}</span></a>
+      <a class="mega-all" href="${BASE}products.html">${l === 'ar' ? 'كل المنتجات' : 'All products'} <span aria-hidden="true">${l === 'ar' ? '←' : '→'}</span></a>
     </div>`;
   }
 
@@ -410,7 +423,7 @@
       const count = l === 'ar' ? (n === 1 ? 'منتج واحد' : (n === 2 ? 'منتجين' : `${n} منتجات`)) : `${n} ${n === 1 ? 'product' : 'products'}`;
       const arrow = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
       return `
-      <a class="hub-card${hubLight(b.color) ? ' is-light' : ''}" href="brand.html?b=${encodeURIComponent(b.key)}" data-cat="${esc(b.category)}" style="--brand:${esc(b.color)}; --i:${i}">
+      <a class="hub-card${hubLight(b.color) ? ' is-light' : ''}" href="${BASE}brands/${encodeURIComponent(b.key)}.html" data-cat="${esc(b.category)}" style="--brand:${esc(b.color)}; --i:${i}">
         <span class="hub-glow" aria-hidden="true"></span>
         <span class="hub-dots" aria-hidden="true"></span>
         <span class="hub-ring" aria-hidden="true"></span>
@@ -467,13 +480,14 @@
     }
     const bp = document.getElementById('brandPage');
     if (bp) {
-      const key = new URLSearchParams(location.search).get('b');
+      const pm = /\/brands\/([^\/]+?)(?:\.html)?$/.exec(location.pathname);
+      const key = pm ? decodeURIComponent(pm[1]) : new URLSearchParams(location.search).get('b');
       const b = brands.find(x => x.key === key);
-      if (!b) { location.replace('products.html'); return; }
-      const bUrl = `https://www.egygulf-foods.com/brand.html?b=${encodeURIComponent(b.key)}`;
+      if (!b) { location.replace(BASE + 'products.html'); return; }
+      const bUrl = `${SITE}${BASE}brands/${encodeURIComponent(b.key)}.html`;
       applyMeta(l, [ l === 'ar' ? `${pick(b.name,l)} | ${catLabel(b.category)} — إيجي جالف فودز` : `${pick(b.name,l)} ${catLabel(b.category)} | EgyGulf Foods`, pick(b.desc,l) ]);
       setMeta('link[rel="canonical"]','href',bUrl); setMeta('meta[property="og:url"]','content',bUrl);
-      if (b.logo) { setMeta('meta[property="og:image"]','content','https://www.egygulf-foods.com/' + b.logo); setMeta('meta[name="twitter:image"]','content','https://www.egygulf-foods.com/' + b.logo); }
+      if (b.logo) { setMeta('meta[property="og:image"]','content',absUrl(b.logo)); setMeta('meta[name="twitter:image"]','content',absUrl(b.logo)); }
       const isLight = hex => { const m = /^#?([0-9a-f]{6})$/i.exec(hex || ''); if (!m) return false;
         const n = parseInt(m[1], 16); return (0.299*(n>>16) + 0.587*((n>>8)&255) + 0.114*(n&255)) > 170; };
       const items = brandProducts(b);
@@ -485,7 +499,7 @@
           <span class="hub-dots" aria-hidden="true"></span>
           <div class="container brand-hero-inner">
             <div class="brand-hero-text">
-              <a class="brand-back has-arrow back" href="products.html?cat=${esc(b.category)}">${l === 'ar' ? 'كل البراندات' : 'All brands'}</a>
+              <a class="brand-back has-arrow back" href="${BASE}products.html?cat=${esc(b.category)}">${l === 'ar' ? 'كل البراندات' : 'All brands'}</a>
               <span class="brand-hero-cat">${esc(catLabel(b.category))}</span>
               <h1>${esc(pick(b.name,l))}</h1>
               <p>${esc(pick(b.desc,l))}</p>
@@ -539,7 +553,7 @@
           <div class="container">
             <h3>${l === 'ar' ? 'براندات تانية' : 'More brands'}</h3>
             <div class="brand-others-row">${others.map(x => `
-              <a href="brand.html?b=${encodeURIComponent(x.key)}" style="--brand:${esc(x.color)}" title="${esc(pick(x.name,l))}">
+              <a href="${BASE}brands/${encodeURIComponent(x.key)}.html" style="--brand:${esc(x.color)}" title="${esc(pick(x.name,l))}">
                 ${x.logo ? `<img src="${esc(x.logo)}" alt="${esc(pick(x.name,l))}" loading="lazy">` : esc(pick(x.name,l))}
               </a>`).join('')}
             </div>
@@ -643,7 +657,7 @@
     }
     bar.innerHTML = `<div class="container">
       <span>🎉 ${dict['offers.bar'] || ''}</span>
-      <a class="offers-bar-link has-arrow" href="offers.html">${dict['offers.barBtn'] || ''}</a>
+      <a class="offers-bar-link has-arrow" href="${BASE}offers.html">${dict['offers.barBtn'] || ''}</a>
       <button type="button" class="offers-bar-close" aria-label="${l === 'ar' ? 'إغلاق' : 'Close'}">×</button>
     </div>`;
   }

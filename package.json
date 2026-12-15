@@ -1,0 +1,14 @@
+{
+  "name": "egygulf-foods-website",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "jsdom": "26.1.0"
+  }
+}
